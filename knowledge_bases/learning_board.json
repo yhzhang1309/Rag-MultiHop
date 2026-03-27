@@ -1,0 +1,21 @@
+{
+    "tasks": [
+        {
+            "id": "task0",
+            "title": "复习",
+            "est_minutes": 30,
+            "completed": false,
+            "created": "2025-12-13"
+        }
+    ],
+    "study_records": [
+        {
+            "date": "2025-11-27",
+            "minutes": 2
+        },
+        {
+            "date": "2025-12-13",
+            "minutes": 1
+        }
+    ]
+}

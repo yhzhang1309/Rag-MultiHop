@@ -1,0 +1,162 @@
+[
+    {
+        "id": "chunk351",
+        "chunk": "《算法竞赛 - 算法基础篇》课程说明​ 1. 课程介绍​ • 本课程总共包含 ​ 个章节，讲解的是在算法竞赛中涉及到的各种基础的算法",
+        "method": "semantic_chunk"
+    },
+    {
+        "id": "chunk352",
+        "chunk": "虽然只有 ​ 个章 节，但是每个章节的内容是很丰富的，因此大家的学习任务还是比较重的",
+        "method": "semantic_chunk"
+    },
+    {
+        "id": "chunk353",
+        "chunk": "6 6 • 针对每一个算法模块，讲解方式为： a. 根据模板题目详细讲解算法原理，并总结出相应的模板",
+        "method": "semantic_chunk"
+    },
+    {
+        "id": "chunk354",
+        "chunk": "b. 讲解该算法配套的若干练习题",
+        "method": "semantic_chunk"
+    },
+    {
+        "id": "chunk355",
+        "chunk": "​ 整个课程学完之后，将会对各种基础算法有一个清晰以及深刻的认知",
+        "method": "semantic_chunk"
+    },
+    {
+        "id": "chunk356",
+        "chunk": "2. 课程要求与建议​ 1. 具备一定的编程基础",
+        "method": "semantic_chunk"
+    },
+    {
+        "id": "chunk357",
+        "chunk": "• 本课程默认各位同学已经学过《C++编程课》以及《数据结构、算法与 STL》，已经熟悉：​ ◦ C++ 的基本语法",
+        "method": "semantic_chunk"
+    },
+    {
+        "id": "chunk358",
+        "chunk": "​ ◦ 各种基础的数据结构",
+        "method": "semantic_chunk"
+    },
+    {
+        "id": "chunk359",
+        "chunk": "◦ 常见的 STL",
+        "method": "semantic_chunk"
+    },
+    {
+        "id": "chunk360",
+        "chunk": "​ • 如果对上述所说的内容一概不知，或者一知半解的话，后续课程将会寸步难行",
+        "method": "semantic_chunk"
+    },
+    {
+        "id": "chunk361",
+        "chunk": "• 如果上述课程没有学过，但是在别的地方已经学过C++和数据结构了，没有什么语法障碍",
+        "method": "semantic_chunk"
+    },
+    {
+        "id": "chunk362",
+        "chunk": "建议是 把上述课程里面的题做一做，做完之后再来听这门课也不迟",
+        "method": "semantic_chunk"
+    },
+    {
+        "id": "chunk363",
+        "chunk": "2. 不要用死记硬背的方式记忆模板，在理解的基础上去记忆",
+        "method": "semantic_chunk"
+    },
+    {
+        "id": "chunk364",
+        "chunk": "• 算法模板指的是常见的算法被实现后的代码",
+        "method": "semantic_chunk"
+    },
+    {
+        "id": "chunk365",
+        "chunk": "这个代码一般比较权威，基本没有 bug，能拿来直接 用，被称之为模板",
+        "method": "semantic_chunk"
+    },
+    {
+        "id": "chunk366",
+        "chunk": "比如： ◦ 在数据结构阶段学习到的快速排序",
+        "method": "semantic_chunk"
+    },
+    {
+        "id": "chunk367",
+        "chunk": "把核心代码拿出来之后，那一小段就是快排的算法模板",
+        "method": "semantic_chunk"
+    },
+    {
+        "id": "chunk368",
+        "chunk": "◦ 把实现链表的代码拿出来，就是链表的模板",
+        "method": "semantic_chunk"
+    },
+    {
+        "id": "chunk369",
+        "chunk": "• 算法模板这个东西确实很实用",
+        "method": "semantic_chunk"
+    },
+    {
+        "id": "chunk370",
+        "chunk": "在解决裸问题的，也就是模板类型的题目时，单单背下这个板子就 能解决问题",
+        "method": "semantic_chunk"
+    },
+    {
+        "id": "chunk371",
+        "chunk": "并且在一定程度上能加快我们写代码的速度",
+        "method": "semantic_chunk"
+    },
+    {
+        "id": "chunk372",
+        "chunk": "此时，一些同学就会陷入一个误区：是不是只要把模板代码背下来，就无敌了？ • 如果各位同学仅仅使用死记硬背的方式去记忆模板，你一定会吃大亏： a. 一旦遇到的题目需要在模板的基础上做修改时，就会束手无策",
+        "method": "semantic_chunk"
+    },
+    {
+        "id": "chunk373",
+        "chunk": "b. 一旦这个问题比较难，你可能压根都想不到用哪个算法去解决问题，拿着一堆模板也无从下 手",
+        "method": "semantic_chunk"
+    },
+    {
+        "id": "chunk374",
+        "chunk": "​ 因此，希望大家不要太依赖这个模板",
+        "method": "semantic_chunk"
+    },
+    {
+        "id": "chunk375",
+        "chunk": "背是要背的，但是一定要在理解模板背后的原理的基础上， 再去记忆",
+        "method": "semantic_chunk"
+    },
+    {
+        "id": "chunk376",
+        "chunk": "我们的课上会讲很多板块题目，也会总结一些算法模板",
+        "method": "semantic_chunk"
+    },
+    {
+        "id": "chunk377",
+        "chunk": "但是，我会重点讲解模板背后的核心思想",
+        "method": "semantic_chunk"
+    },
+    {
+        "id": "chunk378",
+        "chunk": "当你把核心思想掌握之后，模板其实就是顺手拈来的事情",
+        "method": "semantic_chunk"
+    },
+    {
+        "id": "chunk379",
+        "chunk": "3. 把纸和笔拿出来，想不清楚的东西，一定要自己动手去模拟一遍",
+        "method": "semantic_chunk"
+    },
+    {
+        "id": "chunk380",
+        "chunk": "• 学习算法的过程中，难免会有一些较难或者较为抽象的内容，一时半会想不清楚",
+        "method": "semantic_chunk"
+    },
+    {
+        "id": "chunk381",
+        "chunk": "这个时候不要只 是简简单单的再听我讲一遍，把纸和笔拿出来，自己推导一下算法原理或者模拟一遍整个算法流 程，会有更加深刻的认知",
+        "method": "semantic_chunk"
+    },
+    {
+        "id": "chunk382",
+        "chunk": "• 学算法也是需要有演草纸的！ 3. 课程中题目出处​ 1. 洛谷：https://www.luogu.com.cn/​ 2. 牛客竞赛：https://ac.nowcoder.com/​ 3. 奥赛一本通：https://ybt.ssoier.cn/index.php​",
+        "method": "semantic_chunk"
+    }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "subject": {
+      "name": "机器学习",
+      "type": "领域"
+    },
+    "predicate": "属于",
+    "object": {
+      "name": "人工智能",
+      "type": "领域"
+    }
+  },
+  {
+    "subject": {
+      "name": "深度学习",
+      "type": "领域"
+    },
+    "predicate": "属于",
+    "object": {
+      "name": "机器学习",
+      "type": "领域"
+    }
+  },
+  {
+    "subject": {
+      "name": "深度学习",
+      "type": "领域"
+    },
+    "predicate": "使用",
+    "object": {
+      "name": "神经网络",
+      "type": "模型"
+    }
+  },
+  {
+    "subject": {
+      "name": "卷积神经网络",
+      "type": "模型"
+    },
+    "predicate": "是",
+    "object": {
+      "name": "深度学习模型",
+      "type": "模型"
+    }
+  },
+  {
+    "subject": {
+      "name": "卷积神经网络",
+      "type": "模型"
+    },
+    "predicate": "应用",
+    "object": {
+      "name": "图像识别",
+      "type": "任务"
+    }
+  },
+  {
+    "subject": {
+      "name": "卷积神经网络",
+      "type": "模型"
+    },
+    "predicate": "应用",
+    "object": {
+      "name": "计算机视觉任务",
+      "type": "任务"
+    }
+  },
+  {
+    "subject": {
+      "name": "循环神经网络",
+      "type": "模型"
+    },
+    "predicate": "是",
+    "object": {
+      "name": "深度学习模型",
+      "type": "模型"
+    }
+  },
+  {
+    "subject": {
+      "name": "循环神经网络",
+      "type": "模型"
+    },
+    "predicate": "擅长处理",
+    "object": {
+      "name": "序列数据",
+      "type": "数据"
+    }
+  },
+  {
+    "subject": {
+      "name": "循环神经网络",
+      "type": "模型"
+    },
+    "predicate": "应用",
+    "object": {
+      "name": "自然语言处理",
+      "type": "任务"
+    }
+  },
+  {
+    "subject": {
+      "name": "循环神经网络",
+      "type": "模型"
+    },
+    "predicate": "应用",
+    "object": {
+      "name": "时间序列预测",
+      "type": "任务"
+    }
+  }
+]
